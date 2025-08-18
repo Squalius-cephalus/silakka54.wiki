@@ -10,7 +10,9 @@ There are now pre-built silakka54 keyboards on the market. I am in no way affili
 
 **However, if you have purchased a wireless Silakka54, it is not compatible with QMK/Vial firmware. At this time, I cannot provide support for those, as I do not have one myself and have no experience with ZMK firmware.** 
 
-You can find more information about ready-made keyboards at (TODO: make page for pre-build keebs)
+You can find more information about ready-made keyboards at [pre-build section.](https://github.com/Squalius-cephalus/silakka54/wiki/Pre%E2%80%90built-silakka54)
 
 ## Accessories
-(TODO: make page for the accessories)
+Silakka54 is designed to work without a case, but if you want case or tenting platform, you can find more information in [here.](https://github.com/Squalius-cephalus/silakka54/wiki/Cases-and-tenting-platforms)
+
+TODO: Add images
