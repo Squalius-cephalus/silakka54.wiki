@@ -7,8 +7,6 @@ From the project repository:
 * Persistent State: LED states are saved to EEPROM and restored on reboot
 * Priority System: Caps lock has highest priority, followed by layer colors
 
-**Repository**: [EloyEMC/Multi-color-LED-indicator-for-Silakka54-with-RP2040-Zero](https://github.com/EloyEMC/Multi-color-LED-indicator-for-Silakka54-with-RP2040-Zero)
 
-**Installation**: [INSTALLATION.md](https://github.com/EloyEMC/Multi-color-LED-indicator-for-Silakka54-with-RP2040-Zero/blob/main/INSTALLATION.md)
-
-TODO: add more firmwares
+> * [Repository](https://github.com/EloyEMC/Multi-color-LED-indicator-for-Silakka54-with-RP2040-Zero)
+> * [Installation](https://github.com/EloyEMC/Multi-color-LED-indicator-for-Silakka54-with-RP2040-Zero/blob/main/INSTALLATION.md)
