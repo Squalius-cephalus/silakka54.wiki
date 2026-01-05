@@ -19,5 +19,9 @@ Optimized for FDM printers. Designed to be slimmer and more robust.
 * [Files and BOM for the case](https://www.printables.com/model/1426694-silakka54-slim-case)
 * [Tenting platform for this case](https://www.printables.com/model/1426694-silakka54-slim-case/files)
 
-TODO:
-Add more cases etc
+## Slim Case for "AliExpress v1.3 Edition"
+<img width="640" alt="slim case by mkmods" src="https://github.com/user-attachments/assets/c2fcee76-e6a8-4861-a6dc-8482ae0465d4" />
+
+Optimized for FDM printers. Covers the MCU and slimmer than most of the cases.
+
+* [Files and guide for the case](https://github.com/humanplayer2/mkmods/tree/main/3dprint/silakka54)
