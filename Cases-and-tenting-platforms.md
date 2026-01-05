@@ -1,4 +1,4 @@
-# Cases and tenting platforms
+
 
 Currently there is no cases for the **wireless silakka54**, but for the wired version there is multiple case designs available.
 
