@@ -1,4 +1,3 @@
-# Troubleshooting
 
 Here is a list of the most common problems you may encounter when using Silakka54 after assembling.
 
