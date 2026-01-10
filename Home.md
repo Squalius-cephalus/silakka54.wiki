@@ -17,8 +17,5 @@ You can find more information about ready-made keyboards at [pre-build section.]
 ## Accessories
 Silakka54 is designed to work without a case, but if you want case or tenting platform, you can find more information in [here.](https://github.com/Squalius-cephalus/silakka54/wiki/Cases-and-tenting-platforms)
 
-***
-
-**TODO:**
-* Add page for build guide
-* Add page how to update the firmware
+## Firmware update
+Updating the silakka54 is easy, more information can be found in the [firmware update](https://github.com/Squalius-cephalus/silakka54/wiki/Firmware-Update) section.
